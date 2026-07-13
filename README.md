@@ -64,8 +64,8 @@ Before running script 0, update the `BASE` path at the top of the script to poin
 ## Quickstart for reviewers
 
 ```bash
-git clone https://github.com/carospark/FAO_ag_check_code_final.git
-cd FAO_ag_check_code_final
+git clone https://github.com/carospark/FAO_ag_check_final.git
+cd FAO_ag_check_final
 pip install -e .
 python src/scripts/2.YC_model.py
 python src/scripts/3.YC_line_plots.py
